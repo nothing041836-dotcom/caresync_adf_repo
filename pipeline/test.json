@@ -41,7 +41,7 @@
 				},
 				"inputs": [
 					{
-						"referenceName": "DS_PostgreSql",
+						"referenceName": "PostgreSqlTable1",
 						"type": "DatasetReference"
 					}
 				],
