@@ -12,7 +12,8 @@
 					"type": "LinkedServiceReference"
 				},
 				"secretName": "adb-secret"
-			}
+			},
+			"existingClusterId": "1218-094956-x2ttmaor"
 		}
 	}
 }
